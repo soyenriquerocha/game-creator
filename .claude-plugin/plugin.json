@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "game-creator",
+  "displayName": "Game Creator",
+  "version": "1.0.0",
+  "description": "Le cuentas tu idea y Claude arma un juego en 3D que se juega en el navegador, con luz de cine, sonido y controles para teclado y celular. Trae un motor, dos juegos completos de ejemplo y un revisor. / Describe an idea and Claude builds a 3D browser game, with a tested engine and two complete example games.",
+  "author": { "name": "Enrique Rocha", "url": "https://www.tododeia.com" },
+  "homepage": "https://www.tododeia.com/community/videojuego-3d-claude",
+  "repository": "https://github.com/soyenriquerocha/game-creator",
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "keywords": ["tododeia", "claude-code", "videojuegos", "game-development", "threejs", "3d", "webgl"]
+}

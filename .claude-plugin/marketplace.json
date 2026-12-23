@@ -1,0 +1,13 @@
+{
+  "name": "game-creator",
+  "description": "Game Creator: el plugin de Claude Code para hacer videojuegos 3D que se juegan en el navegador. / Claude Code plugin for making 3D browser games.",
+  "owner": { "name": "Enrique Rocha", "url": "https://www.tododeia.com" },
+  "plugins": [
+    {
+      "name": "game-creator",
+      "source": "./",
+      "description": "ES: Cuéntale tu idea y arma un juego 3D para el navegador, con motor, dos juegos de ejemplo y revisor. EN: Describe an idea and get a 3D browser game, with an engine, two example games and a checker.",
+      "category": "development"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.webp binary
+*.png binary
+skills/game-creator/assets/starter/models.js -diff linguist-generated
+skills/game-creator/examples/doce-pedidos/models.js -diff linguist-generated

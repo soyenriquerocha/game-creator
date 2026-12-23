@@ -1,0 +1,30 @@
+name: compuerta
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compuerta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Pruebas
+        run: python3 -m unittest discover tests
+      - name: Sintaxis de los juegos
+        run: |
+          for f in skills/game-creator/assets/starter/*.js skills/game-creator/examples/doce-pedidos/*.js; do
+            node --input-type=module --check < "$f" || exit 1
+          done
+      - name: Manifiestos del plugin
+        run: npx -y @anthropic-ai/claude-code@latest plugin validate .
